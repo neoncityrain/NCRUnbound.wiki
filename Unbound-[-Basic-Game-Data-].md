@@ -24,7 +24,7 @@ Unbound is an entomophage, or an eater of primarily bugs. He gets increased food
 
 Blue fruit may seem to be the exception; but lore-wise, [Blue Fruit is the pupa of a bug](https://rainworld.miraheze.org/wiki/Looks_to_the_Moon/Dialogue#Blue_Fruit). That said, he CAN eat Slime Mold and Mushrooms, suggesting he has no biological problem with fungi.
 
-The food values of Batflies, Lantern Mice, EggBug Eggs, and Scavenger corpses have been reduced in order to stifle common 'cheesing' methods. (Batflies are common in every region, Lantern Mice can nearly assure progress through Shaded Citadel, Eggbugs can be repeatedly hunted and hoarded, and forcing Scavenger reputation to its minimum for a roving food source is an occasional strategy. In this way, Unbound is pushed to travel farther and move quickly from region to region.
+The food values of Batflies, Lantern Mice, EggBug Eggs, and Scavenger corpses have been reduced in order to stifle common 'cheesing' methods. (Batflies are common in every region, Lantern Mice can nearly assure progress through Shaded Citadel, Eggbugs can be repeatedly hunted and hoarded, and forcing Scavenger reputation to its minimum for a roving food source is an occasional strategy. In this way, Unbound is pushed to travel farther and move quickly from region to region.)
 
 # Opening
 Unbound's opening cutscene involves him stepping out of a snowy Iterator's structure with Gamma pointing him toward an iterator. He jumps into water to swim to where he is being lef, but ends up growing exhausted and sinking in the water. He then falls from a great height into a cave, stunned and breathless. The player is given control once his breath returns.
