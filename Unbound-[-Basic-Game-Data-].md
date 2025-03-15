@@ -47,9 +47,8 @@ Unbound starts with a violet pearl in his stomach, known in the code as the "Unb
 * Echoes spawn despite their normal requirements as long as his maximum is below five and they have been pinged, allowing him to reach ten karma.
 * A unique Overseer (Gamma Cassiopeia) follows Unbound and can enter shelters. The Overseers of both Moon and Pebbles can be found, but only Gamma will stay with Unbound.
 * Thrown Spears have the same damage as Monk.
-* Unbound can maul, but unlike Artificer, cannot reliably stun enemies to do so without something else's help.
+* Unbound can maul, but unlike Artificer, cannot reliably stun enemies to do so without something else's help. His maul damage is 3 times the "norm".
 * Swim speed is greatly reduced, causing water to be a serious danger and hinderance.
-* Unbound can maul. 
 * Unbound can survive certain shocks, such as centipedes bigger than them or a hit from a zap coil, with only injury. However, red centipedes will always kill him.
 * Cyan Lizards treat Unbound differently than other Slugcats. They will attack him if lizard rep is very low, be mildly territorial if his rep is neutral, and consider him to be their pack if his rep is very high.
 * Unbound cannot swallow normal objects, and will only be able to store his unique pearl in his stomach.
