@@ -27,7 +27,7 @@ Blue fruit may seem to be the exception; but lore-wise, [Blue Fruit is the pupa 
 The food values of Batflies, Lantern Mice, EggBug Eggs, and Scavenger corpses have been reduced in order to stifle common 'cheesing' methods. (Batflies are common in every region, Lantern Mice can nearly assure progress through Shaded Citadel, Eggbugs can be repeatedly hunted and hoarded, and forcing Scavenger reputation to its minimum for a roving food source is an occasional strategy. In this way, Unbound is pushed to travel farther and move quickly from region to region.)
 
 # Opening
-Unbound's opening cutscene involves him stepping out of a snowy Iterator's structure with Gamma pointing him toward an iterator. He jumps into water to swim to where he is being lef, but ends up growing exhausted and sinking in the water. He then falls from a great height into a cave, stunned and breathless. The player is given control once his breath returns.
+Unbound's opening cutscene involves him stepping out of a snowy Iterator's structure with Gamma pointing him toward an iterator. He jumps into water to swim to where he is being led, but ends up growing exhausted and sinking in the water. He then falls from a great height into a cave, stunned and breathless. The player is given control once his breath returns.
 
 The intro sequence was drawn by Agriocnemis.
 
