@@ -95,7 +95,7 @@ Longjumping while NOT overcharged causes Unbound to launch farther than a slugca
 
 **Double Jump**
 
-Pressing the jump key while in the air will cause Unbound to lunge forward with a similar effect and the same audio cue as a Cyan Lizard's jump. While similar to Artificer, this jump does not cause a stun, has a longer cooldown, cannot parry, cannot be and can be used while holding a Grapple Worm. There is a cooldown after using it, as indicated by the colour of his rings. This cooldown is significantly shortened in zero gravity. These jumps can, however, be risky, as each double jump emits sound that other creatures can hear. The cooldown can be tweaked in the remix menu.
+Pressing the jump key while in the air will cause Unbound to lunge forward with a similar effect and the same audio cue as a Cyan Lizard's jump. While similar to Artificer, this jump does not cause a stun, has a longer cooldown, cannot parry, and can be used while holding a Grapple Worm. There is a cooldown after using it, as indicated by the colour of his rings. This cooldown is significantly shortened in zero gravity. These jumps can, however, be risky, as each double jump emits sound that other creatures can hear. The cooldown can be tweaked in the remix menu.
 
 **Triple Jump**
 
