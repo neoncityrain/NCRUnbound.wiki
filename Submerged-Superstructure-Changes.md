@@ -19,8 +19,8 @@ MS_UNBTUT, AKA "Unbound Tutorial." Top connection heads to Farside.
 
 MS_UNBDMI09. Based on DM_I09 from Spearmaster's campaign, replacing both MS_VENT16 and MS_VENT17. The cell here periodically turns on and off.
 ![MS_UNBDMI09_0_2025-03-15_19-10-13](https://github.com/user-attachments/assets/977448b3-39e0-4250-8ad9-c01e0acf415c)
-![MS_UNBDMI09_1_2025-03-15_19-10-13](https://github.com/user-attachments/assets/1fae5209-15c7-4d8f-93f2-c4473977fbb9)
 ![MS_UNBDMI09_2_2025-03-15_19-10-13](https://github.com/user-attachments/assets/3ddfdd9b-ddb3-4cab-804d-eeb864272cec)
+![MS_UNBDMI09_1_2025-03-15_19-10-13](https://github.com/user-attachments/assets/1fae5209-15c7-4d8f-93f2-c4473977fbb9)
 ![MS_UNBDMI09_3_2025-03-15_19-10-13](https://github.com/user-attachments/assets/9a3ffbbc-5283-4082-8b22-50d828586981)
 
 MS_UNBI06. Colours shown here are lighter than in-game. Considered a new room, as it is based on DM_I06 more than MS_I06.
