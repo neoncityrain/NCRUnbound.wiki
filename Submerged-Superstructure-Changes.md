@@ -98,14 +98,6 @@ MS_HEART. Subject to major change (i dont wike it). New connection added (upward
 ![MS_UNBHEART_8_2025-03-15_19-48-11](https://github.com/user-attachments/assets/bab0f579-02fd-40a3-a497-f3558fe91700)
 ![MS_UNBHEART_10_2025-03-15_19-48-11](https://github.com/user-attachments/assets/755b7bad-69fc-4032-b7f1-2ee894141afb)
 
-MS_CORTEX.
-![MS_UNBCORTEX_2_2025-03-15_19-52-35](https://github.com/user-attachments/assets/d303df14-b14d-4536-a5d6-a365670999fa)
-![MS_UNBCORTEX_3_2025-03-15_19-52-35](https://github.com/user-attachments/assets/791fd147-d9f8-4963-a71e-0e2ff39800bb)
-![MS_UNBCORTEX_0_2025-03-15_19-52-35](https://github.com/user-attachments/assets/cdbe723a-80a4-4b86-81a6-1e6684fe1dc7)
-![MS_UNBCORTEX_1_2025-03-15_19-52-35](https://github.com/user-attachments/assets/257126e1-9d60-49ea-ade7-b41421daabb7)
-![MS_UNBCORTEX_4_2025-03-15_19-52-35](https://github.com/user-attachments/assets/57b2c938-bbf4-4199-9c49-c257f03a3c2f)
-![MS_UNBCORTEX_5_2025-03-15_19-52-35](https://github.com/user-attachments/assets/fe9f6bec-4c69-4867-9db3-b44fb249ccab)
-
 MS_bitteraccess.
 ![MS_unbbitteraccess_0_2025-03-15_19-58-47](https://github.com/user-attachments/assets/2251d104-56b9-4b87-aaa6-8c68e706c065)
 ![MS_unbbitteraccess_1_2025-03-15_19-58-47](https://github.com/user-attachments/assets/9cc3938e-029f-48d6-b79c-7a5100a9dd2e)
